@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Invaders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score">Score: 0</div>
+            <div id="lives">Lives: 3</div>
+            <div id="level">Level: 1</div>
+            <div id="start-screen" class="screen">
+                <h1>Pokemon Invaders</h1>
+                <p>Use Arrow Keys to Move</p>
+                <p>Space to Throw Pokeballs</p>
+                <div id="high-scores">
+                    <h3>High Scores</h3>
+                    <ul id="score-list"></ul>
+                </div>
+                <p class="blink">Press Space to Start</p>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h1>Game Over</h1>
+                <p id="final-score">Score: 0</p>
+                <div id="high-score-input" class="hidden">
+                    <p>New High Score!</p>
+                    <input type="text" id="player-name" placeholder="ENTER NAME" maxlength="3">
+                    <button id="save-score-btn">SAVE</button>
+                </div>
+                <p id="restart-msg">Press Space to Restart</p>
+            </div>
+            <div id="win-screen" class="screen hidden">
+                <h1>You Win!</h1>
+                <p>Press Space to Play Again</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
